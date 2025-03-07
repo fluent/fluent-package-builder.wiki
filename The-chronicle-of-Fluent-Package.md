@@ -13,6 +13,9 @@
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|5.0.6|fluentd-1.16.7|ruby 3.2.7 (2025-02-04 revision 02ec315244) [x64-mingw-ucrt]|
+|5.0.5|fluentd-1.16.6|ruby 3.2.6 (2024-10-30 revision 63aeb018eb) [x64-mingw-ucrt]|
+|5.0.4|fluentd-1.16.5|ruby 3.2.4 (2024-04-23 revision af471c0e01) [x64-mingw-ucrt]|
 |5.0.3|fluentd-1.16.5|ruby 3.2.3 (2024-01-18 revision 52bb2ac0a6) [x64-mingw-ucrt]|
 |5.0.2|fluentd-1.16.3|ruby 3.2.2 (2023-03-30 revision e51014f9c0) [x64-mingw-ucrt]|
 |5.0.1|fluentd-1.16.2|ruby 3.2.2 (2023-03-30 revision e51014f9c0) [x64-mingw-ucrt]|
