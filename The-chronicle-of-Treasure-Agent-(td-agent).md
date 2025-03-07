@@ -1,7 +1,13 @@
+
 # History of bundled fluentd version
 
-EOL: Dec, 2023
-* ref. [Drop schedule announcement about EOL of Treasure Agent (td-agent) 4](https://www.fluentd.org/blog/schedule-for-td-agent-4-eol)
+> [!CAUTION]
+> td-agent had already reached EOL Dec, 2023.
+>
+> DO NOT USE td-agent ANYMORE! MIGRATE TO fluent-package!!!
+>
+> ref. [Drop schedule announcement about EOL of Treasure Agent (td-agent) 4](https://www.fluentd.org/blog/schedule-for-td-agent-4-eol)
+
 ## Windows
 
 ### 4.x
