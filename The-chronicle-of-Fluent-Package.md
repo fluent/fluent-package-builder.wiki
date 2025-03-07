@@ -88,3 +88,8 @@ Since 5.1.0, the content of package was different from Fluent Package (LTS)
 ### RHEL 7 (x86_64/aarch64)
 
 No support since 5.0.4
+
+|5.0.3|fluentd-1.16.5|ruby 3.2.3 (2024-01-18 revision 52bb2ac0a6) [x86_64-linux]|
+|5.0.2|fluentd-1.16.3|ruby 3.2.2 (2023-03-30 revision e51014f9c0) [x86_64-linux]|
+|5.0.1|fluentd-1.16.2|ruby 3.2.2 (2023-03-30 revision e51014f9c0) [x86_64-linux]|
+|5.0.0|fluentd-1.16.2|ruby 3.2.2 (2023-03-30 revision e51014f9c0) [x86_64-linux]|
