@@ -71,6 +71,8 @@ x86_64/aarch64
 |td-agent-4.4.0-1.el9.x86_64.rpm|fluentd-1.15.1|ruby 3.1.2p20 (2022-04-12 revision 4491bb740a) [x86_64-linux]|
 |td-agent-4.3.2-1.el9.x86_64.rpm|fluentd-1.14.6|ruby 3.1.2p20 (2022-04-12 revision 4491bb740a) [x86_64-linux]|
 
+td-agent was pulished since td-agent 4.3.2-1 for RHEL 9.
+
 ### RHEL 8
 
 #### 4.x
