@@ -70,6 +70,9 @@ No support since 5.0.4.
 
 Since 5.1.0, the content of package was different from Fluent Package (LTS)
 
+* [5.2.0: 2024-12-14](https://www.fluentd.org/blog/fluent-package-v5.2.0-has-been-released)
+* [5.1.0: 2024-07-29](https://www.fluentd.org/blog/fluent-package-v5.1.0-has-been-released)
+
 ### Windows
 
 ### RHEL 9 (x86_64/aarch64)
