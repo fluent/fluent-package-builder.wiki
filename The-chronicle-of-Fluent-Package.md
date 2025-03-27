@@ -9,6 +9,15 @@
 
 ## Fluent Package (LTS)
 
+* 5.0.7: 2025-05-XX (T.B.D.)
+* [5.0.6: 2025-02-14](https://www.fluentd.org/blog/fluent-package-v5.0.6-has-been-released)
+* [5.0.5: 2024-11-08](https://www.fluentd.org/blog/fluent-package-v5.0.5-has-been-released)
+* [5.0.4: 2024-06-29](https://www.fluentd.org/blog/fluent-package-v5.0.4-has-been-released)
+* [5.0.3: 2024-03-29](https://www.fluentd.org/blog/fluent-package-v5.0.3-has-been-released)
+* [5.0.2: 2023-11-29](https://www.fluentd.org/blog/fluent-package-v5.0.2-has-been-released)
+* 5.0.1: 2023-08-29 No Blog entry
+* 5.0.0: 2023-07-28 No Blog entry
+
 ### Windows (x64)
 
 |Fluent-Package|Fluentd|Ruby|
