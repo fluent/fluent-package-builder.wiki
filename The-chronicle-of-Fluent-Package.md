@@ -78,6 +78,8 @@ Since 5.1.0, the content of package was different from Fluent Package (LTS)
 
 ### Windows
 
+|Fluent-Package|Fluentd|Ruby|
+|---|---|---|
 |5.2.0|fluentd-1.18.0|ruby 3.2.6 (2024-10-30 revision 63aeb018eb) [x64-mingw-ucrt]|
 |5.1.0|fluentd-1.17.0|ruby 3.2.5 (2024-07-26 revision 31d0f1a2e7) [x64-mingw-ucrt]|
 |5.0.4|fluentd-1.16.5|ruby 3.2.4 (2024-04-23 revision af471c0e01) [x64-mingw-ucrt]|
