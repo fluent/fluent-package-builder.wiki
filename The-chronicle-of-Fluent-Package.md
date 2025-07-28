@@ -9,7 +9,7 @@
 
 ## Fluent Package (LTS)
 
-* 5.0.7: 2025-05-XX (T.B.D.)
+* [5.0.7: 2025-05-16](https://www.fluentd.org/blog/fluent-package-v5.0.7-has-been-released)
 * [5.0.6: 2025-02-14](https://www.fluentd.org/blog/fluent-package-v5.0.6-has-been-released)
 * [5.0.5: 2024-11-08](https://www.fluentd.org/blog/fluent-package-v5.0.5-has-been-released)
 * [5.0.4: 2024-06-29](https://www.fluentd.org/blog/fluent-package-v5.0.4-has-been-released)
