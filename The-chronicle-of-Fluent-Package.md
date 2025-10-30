@@ -7,7 +7,75 @@
 
 # History of bundled fluentd version
 
-## Fluent Package (LTS)
+## Fluent Package v6 (LTS)
+
+* [6.0.0: 2025-08-29](https://www.fluentd.org/blog/fluent-package-v6.0.0-has-been-released)
+
+### RHEL 10 (x86_64/aarch64)
+
+|Fluent-Package|Fluentd|Ruby|
+|---|---|---|
+|6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
+
+### RHEL 9 2023 (x86_64/aarch64)
+
+|Fluent-Package|Fluentd|Ruby|
+|---|---|---|
+|6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
+
+### RHEL 8 (x86_64/aarch64)
+
+|Fluent-Package|Fluentd|Ruby|
+|---|---|---|
+|6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
+
+### AmazonLinux 2023 (x86_64/aarch64)
+
+|Fluent-Package|Fluentd|Ruby|
+|---|---|---|
+|6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
+
+### Windows (x64)
+
+|Fluent-Package|Fluentd|Ruby|
+|---|---|---|
+|6.0.0|fluentd-1.19.0||
+
+## Fluent Package v6 (Normal Release)
+
+* [6.0.0: 2025-08-29](https://www.fluentd.org/blog/fluent-package-v6.0.0-has-been-released)
+
+### RHEL 10 (x86_64/aarch64)
+
+|Fluent-Package|Fluentd|Ruby|
+|---|---|---|
+|6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
+
+### RHEL 9 2023 (x86_64/aarch64)
+
+|Fluent-Package|Fluentd|Ruby|
+|---|---|---|
+|6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
+
+### RHEL 8 (x86_64/aarch64)
+
+|Fluent-Package|Fluentd|Ruby|
+|---|---|---|
+|6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
+
+### AmazonLinux 2023 (x86_64/aarch64)
+
+|Fluent-Package|Fluentd|Ruby|
+|---|---|---|
+|6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
+
+### Windows (x64)
+
+|Fluent-Package|Fluentd|Ruby|
+|---|---|---|
+|6.0.0|fluentd-1.19.0||
+
+## Fluent Package v5 (LTS)
 
 * [5.0.8: 2025-10-08](https://www.fluentd.org/blog/fluent-package-v5.0.8-has-been-released)
 * [5.0.7: 2025-05-16](https://www.fluentd.org/blog/fluent-package-v5.0.7-has-been-released)
@@ -33,7 +101,6 @@
 |5.0.0|fluentd-1.16.2|ruby 3.2.2 (2023-03-30 revision e51014f9c0) [x64-mingw-ucrt]|
 
 ### RHEL 9 (x86_64/aarch64)
-
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
