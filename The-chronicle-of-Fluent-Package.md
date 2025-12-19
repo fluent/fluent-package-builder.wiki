@@ -9,24 +9,28 @@
 
 ## Fluent Package v6 (LTS)
 
+* [6.0.1: 2025-11-1](https://www.fluentd.org/blog/fluent-package-v6.0.1-has-been-released)
 * [6.0.0: 2025-08-29](https://www.fluentd.org/blog/fluent-package-v6.0.0-has-been-released)
 
 ### RHEL 10 (x86_64/aarch64)
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|6.0.1|fluentd-1.19.1|ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [x86_64-linux]|
 |6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
 
 ### RHEL 9 2023 (x86_64/aarch64)
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|6.0.1|fluentd-1.19.1|ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [x86_64-linux]|
 |6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
 
 ### RHEL 8 (x86_64/aarch64)
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|6.0.1|fluentd-1.19.1|ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [x86_64-linux]|
 |6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
 
 ### AmazonLinux 2023 (x86_64/aarch64)
