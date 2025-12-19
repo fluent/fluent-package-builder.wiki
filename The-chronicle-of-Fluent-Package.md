@@ -77,6 +77,7 @@
 
 ## Fluent Package v5 (LTS)
 
+* [5.0.9: 2025-12-19](https://www.fluentd.org/blog/fluent-package-v5.0.9-has-been-released)
 * [5.0.8: 2025-10-08](https://www.fluentd.org/blog/fluent-package-v5.0.8-has-been-released)
 * [5.0.7: 2025-05-16](https://www.fluentd.org/blog/fluent-package-v5.0.7-has-been-released)
 * [5.0.6: 2025-02-14](https://www.fluentd.org/blog/fluent-package-v5.0.6-has-been-released)
@@ -91,6 +92,8 @@
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|5.0.9|fluentd-1.16.11|ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [x64-mingw-ucrt]|
+|5.0.8|fluentd-1.16.10|ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [x64-mingw-ucrt]|
 |5.0.7|fluentd-1.16.9|ruby 3.2.8 (2025-03-26 revision 13f495dc2c) [x64-mingw-ucrt]|
 |5.0.6|fluentd-1.16.7|ruby 3.2.7 (2025-02-04 revision 02ec315244) [x64-mingw-ucrt]|
 |5.0.5|fluentd-1.16.6|ruby 3.2.6 (2024-10-30 revision 63aeb018eb) [x64-mingw-ucrt]|
@@ -104,6 +107,8 @@
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|5.0.9|fluentd-1.16.11|ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [x86_64-linux]|
+|5.0.8|fluentd-1.16.10|ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [x86_64-linux]|
 |5.0.7|fluentd-1.16.9|ruby 3.2.8 (2025-03-26 revision 13f495dc2c) [x86_64-linux]|
 |5.0.6|fluentd-1.16.7|ruby 3.2.7 (2025-02-04 revision 02ec315244) [x86_64-linux]|
 |5.0.5|fluentd-1.16.6|ruby 3.2.6 (2024-10-30 revision 63aeb018eb) [x86_64-linux]|
@@ -117,6 +122,8 @@
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|5.0.9|fluentd-1.16.11|ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [x86_64-linux]|
+|5.0.8|fluentd-1.16.10|ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [x86_64-linux]|
 |5.0.7|fluentd-1.16.9|ruby 3.2.8 (2025-03-26 revision 13f495dc2c) [x86_64-linux]|
 |5.0.6|fluentd-1.16.7|ruby 3.2.7 (2025-02-04 revision 02ec315244) [x86_64-linux]|
 |5.0.5|fluentd-1.16.6|ruby 3.2.6 (2024-10-30 revision 63aeb018eb) [x86_64-linux]|
