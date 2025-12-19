@@ -79,7 +79,7 @@
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
-|6.0.0|fluentd-1.19.0||
+|6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x64-mingw-ucrt]|
 
 ## Fluent Package v5 (LTS)
 
