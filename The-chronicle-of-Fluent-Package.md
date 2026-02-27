@@ -36,6 +36,7 @@ gantt
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|6.0.2|fluentd-1.19.2|ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]|
 |6.0.1|fluentd-1.19.1|ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [x86_64-linux]|
 |6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
 
@@ -43,6 +44,7 @@ gantt
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|6.0.2|fluentd-1.19.2|ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]|
 |6.0.1|fluentd-1.19.1|ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [x86_64-linux]|
 |6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
 
@@ -50,6 +52,7 @@ gantt
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|6.0.2|fluentd-1.19.2|ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]|
 |6.0.1|fluentd-1.19.1|ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [x86_64-linux]|
 |6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
 
@@ -57,6 +60,7 @@ gantt
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|6.0.2|fluentd-1.19.2|ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]|
 |6.0.1|fluentd-1.19.1|ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [x86_64-linux]|
 |6.0.0|fluentd-1.19.0|ruby 3.4.5 (2025-07-16 revision 20cda200d3) +PRISM [x86_64-linux]|
 
