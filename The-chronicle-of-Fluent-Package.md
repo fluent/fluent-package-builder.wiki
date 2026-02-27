@@ -28,6 +28,7 @@ gantt
 
 ## Fluent Package v6 (LTS)
 
+* [6.0.2: 2026-02-27](https://www.fluentd.org/blog/fluent-package-v6.0.2-has-been-released)
 * [6.0.1: 2025-11-11](https://www.fluentd.org/blog/fluent-package-v6.0.1-has-been-released)
 * [6.0.0: 2025-08-29](https://www.fluentd.org/blog/fluent-package-v6.0.0-has-been-released)
 
