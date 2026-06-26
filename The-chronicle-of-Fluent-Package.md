@@ -1,10 +1,10 @@
 # Support Lifecycle
 
 * [Fluent Package (LTS)](#fluent-package-lts)
-  * v5 (LTS) scheduled EOL: Dec, 2025 
+  * v5 (LTS) EOL: Dec, 2025 💣
   * v6 (LTS) scheduled EOL: Dec, 2027 
 * [Fluent Package](#fluent-package-normal-release)
-  * v5 scheduled EOL: Aug, 2025
+  * v5 scheduled EOL: Aug, 2025 💣
 
 ```mermaid
 gantt
@@ -14,7 +14,7 @@ gantt
 
     section v5.0.x (LTS)
     Full Support        :done, v5-full, 2023-08-29, 2025-08-29
-    Maintenance Support :        v5-main, 2025-08-30, 2025-12-31
+    Maintenance Support :done  v5-main, 2025-08-30, 2025-12-31
     End of Support      :milestone, v5-eol, 2025-12-31, 0d
 
     section v6.0.x (LTS)
