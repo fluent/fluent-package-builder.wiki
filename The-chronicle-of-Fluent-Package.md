@@ -88,6 +88,7 @@ gantt
 
 |Fluent-Package|Fluentd|Ruby|Note|
 |---|---|---|---|
+|6.0.6|fluentd-1.19.4|ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x64-mingw-ucrt]|
 |6.0.5|fluentd-1.19.4|ruby 3.4.11 (2026-03-11 revision 592f1ffdb3) +PRISM [x64-mingw-ucrt]|
 |6.0.4|fluentd-1.19.3|ruby 3.4.9 (2026-03-11 revision 76cca827ab) +PRISM [x64-mingw-ucrt]|
 |6.0.3|fluentd-1.19.2|ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x64-mingw-ucrt]|Out of sync with 3.4.9|
