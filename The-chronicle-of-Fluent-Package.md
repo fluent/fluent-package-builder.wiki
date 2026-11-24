@@ -28,6 +28,7 @@ gantt
 
 ## Fluent Package v6 (LTS)
 
+* [6.0.6: 2026-11-24](https://www.fluentd.org/blog/fluent-package-v6.0.6-has-been-released)
 * [6.0.5: 2026-09-29](https://www.fluentd.org/blog/fluent-package-v6.0.5-has-been-released)
 * [6.0.4: 2026-06-26](https://www.fluentd.org/blog/fluent-package-v6.0.4-has-been-released)
 * [6.0.3: 2026-03-27](https://www.fluentd.org/blog/fluent-package-v6.0.3-has-been-released)
@@ -39,6 +40,7 @@ gantt
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|6.0.6|fluentd-1.19.4|ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]|
 |6.0.5|fluentd-1.19.4|ruby 3.4.11 (2026-09-23 revision 592f1ffdb3) +PRISM [x86_64-linux]|
 |6.0.4|fluentd-1.19.3|ruby 3.4.9 (2026-03-11 revision 76cca827ab) +PRISM [x86_64-linux]|
 |6.0.3|fluentd-1.19.3|ruby 3.4.9 (2026-03-11 revision 76cca827ab) +PRISM [x86_64-linux]|
@@ -50,6 +52,7 @@ gantt
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|6.0.6|fluentd-1.19.4|ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]|
 |6.0.5|fluentd-1.19.4|ruby 3.4.11 (2026-09-23 revision 592f1ffdb3) +PRISM [x86_64-linux]|
 |6.0.4|fluentd-1.19.3|ruby 3.4.9 (2026-03-11 revision 76cca827ab) +PRISM [x86_64-linux]|
 |6.0.3|fluentd-1.19.2|ruby 3.4.9 (2026-03-11 revision 76cca827ab) +PRISM [x86_64-linux]|
@@ -61,6 +64,7 @@ gantt
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|6.0.6|fluentd-1.19.4|ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]|
 |6.0.5|fluentd-1.19.4|ruby 3.4.11 (2026-09-23 revision 592f1ffdb3) +PRISM [x86_64-linux]|
 |6.0.4|fluentd-1.19.3|ruby 3.4.9 (2026-03-11 revision 76cca827ab) +PRISM [x86_64-linux]|
 |6.0.2|fluentd-1.19.2|ruby 3.4.9 (2026-03-11 revision 76cca827ab) +PRISM [x86_64-linux]|
@@ -72,6 +76,7 @@ gantt
 
 |Fluent-Package|Fluentd|Ruby|
 |---|---|---|
+|6.0.6|fluentd-1.19.4|ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]|
 |6.0.5|fluentd-1.19.4|ruby 3.4.11 (2026-09-23 revision 592f1ffdb3) +PRISM [x86_64-linux]|
 |6.0.4|fluentd-1.19.3|ruby 3.4.9 (2026-03-11 revision 76cca827ab) +PRISM [x86_64-linux]|
 |6.0.3|fluentd-1.19.2|ruby 3.4.9 (2026-03-11 revision 76cca827ab) +PRISM [x86_64-linux]|
